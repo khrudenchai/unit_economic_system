@@ -1,0 +1,6 @@
+{
+  "name": "สังคมศึกษาฯ ม.2 — ส22103 เศรษฐศาสตร์",
+  "description": "สื่อการเรียนการสอนเชิงโต้ตอบ วิชาสังคมศึกษาฯ รหัส ส22103 ชั้น ม.2 เรื่อง ระบบเศรษฐกิจ การพึ่งพา และการแข่งขันทางเศรษฐกิจในทวีปเอเชีย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
